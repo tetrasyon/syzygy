@@ -1,5 +1,41 @@
 # Syzygy
 
+*Türkçe açıklama aşağıdadır. / Turkish description below.*
+
+## English
+
+A small Windows tool that finds duplicate images.
+
+It scans its folder and all subfolders and finds identical images, including copies that were rotated (90/180/270), mirrored, resized, recompressed or converted to another format.
+
+**It never deletes, modifies or moves any file.** It only creates shortcuts (.lnk) in an `eslesenler` ("matches") folder. The decision to delete is entirely yours.
+
+Supported formats: jpg, jpeg, png, webp, bmp, gif, tif, tiff
+
+### Usage
+
+1. Download [`Syzygy.cmd`](Syzygy.cmd).
+2. Put it in the folder with your images.
+3. Double-click it.
+
+Results are grouped in two subfolders inside `eslesenler`:
+- **Tam Eşleşmeler** (full matches): strong matches
+- **Yarım Eşleşmeler** (partial matches): possible matches you should check
+
+If WebP files cannot be opened, install "WebP Image Extensions" from the Microsoft Store.
+
+### Download options
+
+- [`Syzygy.cmd`](Syzygy.cmd): ready-to-run file
+- [`Syzygy.txt`](Syzygy.txt): the same code as a text file. Rename it to `.cmd` to use it.
+- Or copy the code at the bottom of this page into a text file and save it as `Syzygy.cmd`.
+
+The program's messages are in Turkish.
+
+---
+
+## Türkçe
+
 Aynı resimleri bulan küçük bir Windows aracı.
 
 Bulunduğu klasör ve alt klasörlerdeki aynı resimleri bulur: döndürülmüş (90/180/270), aynalanmış, yeniden boyutlandırılmış, yeniden sıkıştırılmış veya farklı formata çevrilmiş kopyaları da yakalar.
@@ -8,7 +44,7 @@ Bulunduğu klasör ve alt klasörlerdeki aynı resimleri bulur: döndürülmüş
 
 Desteklenen formatlar: jpg, jpeg, png, webp, bmp, gif, tif, tiff
 
-## Kullanım
+### Kullanım
 
 1. [`Syzygy.cmd`](Syzygy.cmd) dosyasını indirin.
 2. Resimlerin olduğu klasöre koyun.
@@ -20,13 +56,15 @@ Sonuçlar `eslesenler` klasöründe iki alt klasörde toplanır:
 
 WebP dosyaları açılamazsa Microsoft Store'dan "WebP Image Extensions" kurun.
 
-## İndirme seçenekleri
+### İndirme seçenekleri
 
 - [`Syzygy.cmd`](Syzygy.cmd): doğrudan çalıştırılabilir dosya
 - [`Syzygy.txt`](Syzygy.txt): aynı kod, metin dosyası olarak. Uzantısını `.cmd` yaparak kullanabilirsiniz.
 - Ya da aşağıdaki kodu kopyalayıp bir metin dosyasına yapıştırın ve `Syzygy.cmd` adıyla kaydedin.
 
-## Kod
+---
+
+## Kod / Code
 
 ```powershell
 <# :
